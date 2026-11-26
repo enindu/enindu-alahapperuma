@@ -99,7 +99,7 @@
                                 <span>Terralink Worldwide</span>
                             </li>
                             <li>
-                                <span>Love Hut</span>
+                                <a href="https://lovehut.lk" target="_blank">Love Hut</a>
                             </li>
                             <li>
                                 <a href="https://ciaolankatours.com" target="_blank">Ciao Lanka Tours & Adventure</a>
