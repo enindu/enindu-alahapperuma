@@ -47,7 +47,7 @@
                                 <a href="https://ynjenlighten.com" target="_blank">YNJ Enlighten</a>
                             </li>
                             <li>
-                                <a href="https://banaano.com" target="_blank">Banaano</a>
+                                <span>Banaano</span>
                             </li>
                             <li>
                                 <span>Elegant Aquatics</span>
